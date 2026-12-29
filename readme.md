@@ -35,3 +35,10 @@ Adjust the number of synthesis steps (1-100). Higher values result in better qua
 
 - NVDA 2026.1 or later.
 - Windows 10/11 (x64).
+## Hive mirror
+
+This repository is also published on Hive, a git forge on Freenet: http://127.0.0.1:7509/v1/contract/web/AqiX61ZEVgTVWudkbTqDv8w57vsQ24ZhjytEGVwzas7A/#/h/FB5tNuSq23W7MxBPhnJkne8zCPVoXtL5AmHvyZ7is2sW/supertonic-nvda
+
+Clone it from the Freenet network with:
+
+    git clone hive://FB5tNuSq23W7MxBPhnJkne8zCPVoXtL5AmHvyZ7is2sW/supertonic-nvda
